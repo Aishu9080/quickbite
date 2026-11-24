@@ -1,0 +1,7 @@
+# Keep the assessment workbook and generated workbooks out of Git.
+*.xlsx
+
+# Local Python environments and generated cache files.
+.venv/
+__pycache__/
+*.py[cod]
